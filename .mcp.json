@@ -1,0 +1,7 @@
+{
+  "windsor-pipeline": {
+    "type": "http",
+    "url": "https://mcp.windsor.ai/pipeline/",
+    "description": "Windsor.ai for CRM & Pipeline: CRM, ad platform and GA4 data and write actions"
+  }
+}
